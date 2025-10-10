@@ -22,7 +22,7 @@ export default function App() {
   return (
      
     <main className="flex min-h-screen flex-col items-center justify-center bg-slate-100 px-6 py-6 dark:bg-slate-950">
-      <div className="mx-auto w-[70%] max-w-5xl">
+      <div className="mx-auto w-[90%] max-w-5xl">
 
         <ChatKitPanel
           theme={scheme}
